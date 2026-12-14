@@ -14,6 +14,7 @@ This project focuses on analyzing financial performance using Microsoft Power BI
 - Build an interactive dashboard for data-driven decision-making.
 
 ## 📂 Dataset Used
+- <a href="https://github.com/akhilsriramula-as/AKHIL-Finance-Data-Analysis/blob/main/Finance%20(1).xlsx">Dataset</a>
 
 **Dataset Name:** Finance.xlsx
 
