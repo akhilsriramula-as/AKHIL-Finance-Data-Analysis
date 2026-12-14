@@ -95,8 +95,6 @@ The dashboard includes interactive slicers and filters:
 
 These interactions allow users to dynamically explore financial performance.
 
-**Power BI Dashboard Link:** [View Interactive Dashboard](ADD_YOUR_POWER_BI_LINK)
-
 ## ⚙️ Project Process
 
 1. **Data Collection:** Imported the Finance dataset from Excel.
