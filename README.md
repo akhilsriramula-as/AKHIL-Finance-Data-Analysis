@@ -111,12 +111,11 @@ These interactions allow users to dynamically explore financial performance.
 ## 🖼️ Dashboard Screenshots
 
 ### Finance Dashboard – Overview
-
-![Finance Dashboard Overview](screenshots/finance-dashboard-overview.png)
+- <a href="https://github.com/akhilsriramula-as/AKHIL-Finance-Data-Analysis/blob/main/Finace%20Dashboard-Overview%20Screenshot.png"> Finance Dashboard-Overview</a>
 
 ### Finance Dashboard – Product Analysis
+- <a href="https://github.com/akhilsriramula-as/AKHIL-Finance-Data-Analysis/blob/main/Finance%20Dashboard-%20Product%20Analysis%20Screenshot.png"> Finance Dashboard-Product Analysis</a>
 
-![Finance Dashboard Product Analysis](screenshots/finance-dashboard-product-analysis.png)
 
 ## 🛠️ Tools & Technologies
 
